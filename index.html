@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prashant Lokhande portfolio</title>
+<meta name="description" content="Prashant Lokhande, Java Full Stack and Android Developer in Pune.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080f1d;--panel:#101a2e;--line:#22304c;--fg:#eaf1fb;--mut:#98a8c4;--acc:#38bdf8;--ink:#04121f;color-scheme:dark}
+:root.light{--bg:#f5f8fc;--panel:#fff;--line:#d5deea;--fg:#0e1a2e;--mut:#4c5d79;--acc:#0369a1;--ink:#fff;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+a{color:var(--acc)}a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1040px;margin:auto;padding-inline:20px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding-block:14px}
+nav b{font-family:"Space Grotesk";margin-right:auto}nav a{color:var(--mut);text-decoration:none;font-size:14px}nav a:hover{color:var(--fg)}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding-block:56px}
+h1{font-size:clamp(2.4rem,7vw,4.2rem)}h1 span{color:var(--acc);display:block}
+.mono,.tag{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--acc);margin:0 0 8px}
+.hero img{width:100%;height:auto;max-width:380px;justify-self:center;border-radius:200px 200px 16px 16px;border:1px solid var(--line)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{padding:11px 20px;border-radius:8px;border:1px solid var(--line);color:var(--fg);text-decoration:none;font-weight:600}
+.btn.main{background:var(--acc);border-color:var(--acc);color:var(--ink)}
+section{padding-block:48px;border-top:1px solid var(--line)}h2{font-size:2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
+[hidden]{display:none!important}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:auto 0 0}
+.chips li{font-size:13px;border:1px solid var(--line);border-radius:99px;padding:3px 11px;color:var(--mut)}
+.more{margin-top:16px}
+.time{list-style:none;margin:0;padding:0;display:grid;gap:26px}.time li{border-left:2px solid var(--acc);padding-left:20px}
+.time p{margin:0}.org{color:var(--mut)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}
+.contact a{overflow-wrap:anywhere}
+footer{padding-block:28px;color:var(--mut);font-size:14px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding-block:32px}.hero img{max-width:280px;grid-row:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.pill{display:inline-block;border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:5px 14px}
+.role{font-family:"JetBrains Mono",monospace;color:var(--acc)}
+.photo{position:relative;justify-self:center;width:100%;max-width:380px}.photo img{display:block}
+.float{position:absolute;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px 14px;font-weight:600;font-size:14px;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding-bottom:40px}.stats div{min-width:0}.stats b{display:block;font:700 2rem "Space Grotesk",sans-serif;color:var(--acc)}.stats span{font-size:13px;color:var(--mut)}
+button{font:inherit;cursor:pointer;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:99px;padding:5px 14px}
+button[aria-pressed=true]{background:var(--acc);color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+@media(max-width:720px){.hero .photo{grid-row:1;max-width:280px}.stats{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.float{animation:none}}
+</style></head><body>
+<header><nav class="wrap"><b>Prashant Lokhande</b><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a><button id="theme" aria-label="Switch light or dark theme">☀</button></nav></header>
+<main class="wrap">
+<div class="hero"><div>
+<p class="mono pill">Open to work · Immediate joiner (0–15 days)</p>
+<h1>Hi, I'm <span>Prashant Lokhande.</span></h1>
+
+<p class="role">$ role = Java Full Stack &amp; Android Developer</p>
+<p>I build web and Android applications with Java, SQL and Firebase, with a focus on clean UI and modular code.</p>
+<div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn resume" href="Prashant_Lokhande_Resume.pdf" download>Download resume</a><a class="btn" href="https://github.com/Prashant12309" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/prashant-lokhande-0990a52b5" target="_blank" rel="noopener">LinkedIn</a></div>
+</div><div class="photo"><img src="photo.jpg" alt="Portrait of Prashant Lokhande" width="800" height="1067"><span class="float" style="left:-6px;top:38%">Java</span><span class="float" style="right:-6px;top:26%;animation-delay:1s">SQL</span><span class="float" style="left:-6px;bottom:14%;animation-delay:2s">Android</span><span class="float" style="right:-6px;bottom:26%;animation-delay:3s">Spring Boot</span></div></div>
+<div class="stats"><div><b>4</b><span>Projects and SQL practice</span></div><div><b>2</b><span>Internships</span></div><div><b>2</b><span>Certifications</span></div><div><b>8.18</b><span>BE CGPA</span></div></div>
+<section id="about"><h2>About me</h2><p>I am a Computer Science engineering graduate (CGPA 8.18) from Pune with internship and project experience in Java, Spring Boot, Android development, REST APIs and SQL. I have hands-on practice with unit testing, debugging, secure coding and Agile SDLC, and I enjoy working with teams to solve problems and ship reliable applications.</p></section>
+<section id="skills"><h2>Skills</h2><div class="grid"><div class="card"><h3>Languages</h3><ul class="chips"><li>Java (Core &amp; Advanced)</li><li>SQL</li><li>JavaScript</li><li>PHP</li><li>XML</li></ul></div><div class="card"><h3>Backend and web</h3><ul class="chips"><li>Spring Boot</li><li>REST APIs</li><li>JSON</li><li>HTML5</li><li>CSS3</li></ul></div><div class="card"><h3>Android</h3><ul class="chips"><li>Android SDK</li><li>Android Studio</li><li>Material Design</li></ul></div><div class="card"><h3>Database and cloud</h3><ul class="chips"><li>MySQL</li><li>Cloud Firestore</li><li>Firebase Authentication</li></ul></div><div class="card"><h3>Engineering practices</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>Gradle</li><li>Unit testing</li><li>Debugging</li><li>DSA</li><li>OOP</li><li>Agile</li><li>Secure coding</li></ul></div></div></section><section id="projects"><h2>Projects</h2><div class="filters"><button data-f="all" aria-pressed="true">All projects</button><button data-f="app" aria-pressed="false">Android</button><button data-f="web" aria-pressed="false">Web</button><button data-f="sql" aria-pressed="false">SQL</button></div><div class="grid"><article class="card"><p class="tag">Android app</p><h3>NextStep Intelligence Platform</h3><p>AI-powered career guidance and mentor matching, with real-time data sync and external APIs for recommendations.</p><ul class="chips"><li>Java</li><li>XML</li><li>Android SDK</li><li>Firebase Auth</li><li>Firestore</li><li>REST APIs</li></ul></article><article class="card"><p class="tag">Web app</p><h3>Weather Forecasting</h3><p>Real-time weather and air pollution forecasts with city search and automatic location detection.</p><ul class="chips"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Geolocation API</li></ul><a class="more" href="https://github.com/Prashant12309/Weather-Forecasting" target="_blank" rel="noopener">View code on GitHub →</a></article><article class="card"><p class="tag">Web platform</p><h3>E-Farming System</h3><p>Responsive agriculture platform with dynamic, interactive pages.</p><ul class="chips"><li>PHP</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul></article><article class="card"><p class="tag">SQL practice</p><h3>SQL E-Commerce Analytics</h3><p>Eight query challenges on users, products and orders tables, covering filtering, GROUP BY, HAVING, INNER and LEFT joins and sorting.</p><ul class="chips"><li>MS SQL Server</li><li>SQL</li><li>Joins</li><li>Aggregations</li></ul><a class="more" href="https://github.com/Prashant12309/SQL_Fundamentals_Ecommerce_Analytics.sql" target="_blank" rel="noopener">View code on GitHub →</a></article></div></section><section id="experience"><h2>Internships</h2><ul class="time"><li><p class="tag">Dec 2024 – Jan 2025</p><h3>Android Developer Intern</h3><p class="org">ProAzure Software Solution Pvt. Ltd.</p><p>Built responsive native Android apps in Java with Material Design, Firebase Authentication and Firestore. Tested and debugged the Login, Dashboard, Profile, Settings and Product Showcase modules.</p></li><li><p class="tag">Jul 2022 – Aug 2022</p><h3>Technical Support Intern</h3><p class="org">Kolte Computer Pvt. Ltd.</p><p>Troubleshot hardware, software and network issues, and helped configure LAN/WAN networks, routers and Wi-Fi.</p></li></ul></section><section id="education"><h2>Education and certifications</h2><ul class="time"><li><p class="tag">2026</p><h3>BE, Computer Science</h3><p class="org">Savitribai Phule Pune University</p><p>CGPA 8.18</p></li><li><p class="tag">2020 – 2023</p><h3>Diploma, Computer Engineering</h3><p class="org">Maharashtra State Board of Technical Education</p><p>79.49%</p></li><li><p class="tag">2020</p><h3>SSC (10th)</h3><p class="org">Maharashtra State Board</p><p>88.80%</p></li></ul><div class="grid" style="margin-top:28px"><div class="card"><p class="tag">GeeksforGeeks</p><h3>Core Java</h3></div><div class="card"><p class="tag">Cisco</p><h3>Data Analytics Essentials</h3></div></div></section>
+<section id="contact"><h2>Let's connect</h2><p>I am looking for Java Full Stack and Android developer roles.</p><div class="contact">
+<div class="card"><p class="tag">Mobile</p><a href="tel:+917517315579">+91 75173 15579</a></div>
+<div class="card"><p class="tag">Email</p><a href="mailto:plokhande886@gmail.com">plokhande886@gmail.com</a></div>
+<div class="card"><p class="tag">LinkedIn</p><a href="https://www.linkedin.com/in/prashant-lokhande-0990a52b5" target="_blank" rel="noopener">prashant-lokhande</a></div>
+<div class="card"><p class="tag">GitHub</p><a href="https://github.com/Prashant12309" target="_blank" rel="noopener">Prashant12309</a></div>
+</div></section></main><footer class="wrap">© 2026 Prashant Lokhande</footer><script>
+const r=document.documentElement,t=document.getElementById('theme');
+t.onclick=()=>r.classList.toggle('light');
+const k={'Android app':'app','Web app':'web','Web platform':'web','SQL practice':'sql'};
+const b=document.querySelectorAll('[data-f]');
+b.forEach(x=>x.onclick=()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));document.querySelectorAll('#projects article').forEach(a=>a.hidden=x.dataset.f!=='all'&&k[a.querySelector('.tag').textContent]!==x.dataset.f)});
+</script></body></html>
